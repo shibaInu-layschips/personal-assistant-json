@@ -1,0 +1,8 @@
+topic-learning-roadmap.txt
+ Include a short note about what ChatGPT asked you, how you answered, and how the roadmap changed after that back-and-forth.
+
+ ChatGPT asked me on my experience with cancer, my knowledge on biology, which part I was most interested in learning, why I was interested. I said I was just curious, I wanted to learn more about everything in general, and I have little background in biology. The roadmap was tailored to what I told ChatGPT and I liked it.
+
+what changed between the first roadmap and the revised roadmap
+one question ChatGPT asked that helped improve the roadmap
+what you would study or make next if you kept going

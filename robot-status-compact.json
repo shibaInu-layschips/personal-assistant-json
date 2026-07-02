@@ -1,0 +1,9 @@
+{
+  "robot_id": "rob-123",
+  "battery_percentage": 87,
+  "is_online": true,
+  "current_location": { "room": "lab", "floor": 3 },
+  "sensor_readings": { "temperature_celsius": 22.4, "notworking_alert": false },
+  "active_tasks": ["bring ice to machine", "fix wall", "return to charger"],
+  "last_command_received": "STOP"
+}

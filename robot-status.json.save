@@ -1,0 +1,39 @@
+robot-status.json
+
+{
+  "robot_id": "ROB-742X",
+  "battery_percentage": 87.5,
+  "is_online": true,
+  "current_location": {
+    "room": "Main Lab",
+    "floor": 3,
+    "coordinates": {
+      "x": 12.4,
+      "y": -4.2
+    }
+  },
+  "sensor_readings": {
+    "temperature_celsius": 22.4,
+    "proximity_alert": false
+  },
+  "active_tasks": [
+    "Calibrate optical sensors",
+    "Fetch inventory sample B-12",
+    "Return to charging dock"
+  ],
+  "last_command_received": "HALT"
+}
+jq . messy.json
+
+
+
+
+jq . messy.json > pretty.json
+
+jq -c . pretty.json
+
+jq . assistant-profile.json
+clear
+
+jq . assistant-profile.json
+

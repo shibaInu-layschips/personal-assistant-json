@@ -1,0 +1,13 @@
+{
+  "student_name": "Emily",
+  "grade_level": 10,
+  "favorite_subject": "english",
+  "uses_voice_mode": true,
+  "daily_study_minutes": 35,
+  "favorite_tools": ["pages", "sunset", "numbers"],
+  "preferences": {
+    "response_style": "warm and friendly",
+    "include_examples": true,
+    "max_answer_length": "long"
+  }
+}

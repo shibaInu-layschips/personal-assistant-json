@@ -1,0 +1,27 @@
+{
+  "class_name": "History",
+  "rm_number": 105,
+  "teacher_name": "Mr. abc",
+  "number_of_students": 30,
+  "teams": ["star", "chicken", "dessert"],
+  "team_specifics": {
+    "star": {
+      "team_name": "Star",
+      "members": ["Lucy", "Abby", "George"],
+      "project_idea": "create a wind vane",
+      "needs_help": true
+    },
+    "chicken": {
+      "team_name": "Chicken",
+      "members": ["Alisa", "Jessica", "Maxine"],
+      "project_idea": "find weather",
+      "needs_help": false
+    },
+    "dessert": {
+      "team_name": "Dessert",
+      "members": ["Peter", "Gabby", "AJ"],
+      "project_idea": "ph of water",
+      "needs_help": false
+    }
+  }
+}

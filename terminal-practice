@@ -1,0 +1,12 @@
+terminal-practice
+~ is a thing you use to jump you directly back to your home directory. It goes directly to your
+labs folder because that is the main folder for your use. It's the main one you're in
+
+This is a relative path bc it shows the location relative to the folder I'm currently in. Absolute paths show the full location.
+
+As a path, . means the current directory and .. means the directory above.
+ex: terminal-practice should be the directory above and inside it there is notes
+
+you press tab to use the autocomplete and it does it for you.
+
+pwd shows you the current directory you're in
